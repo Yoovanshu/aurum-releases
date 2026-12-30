@@ -1,7 +1,7 @@
 {
- "versionCode": 5,
- "versionName": "1.4.0",
+ "versionCode": 6,
+ "versionName": "1.5.0",
  "apk": "aurum.apk",
- "sha256": "efbd73c607772a6629e27ab847381673b699767a3648fbc178ed71ccf2e47b0d",
- "notes": "Centred amount, no credit cards when receiving money. Also: all entry types visible, calmer dark theme, Reserves."
+ "sha256": "78822a24d4b2793f8ef923440c4e12535e46d7dbcfae4fdbfa3d89f48ceec413",
+ "notes": "Cards: extra paid is tracked and shown, with a warning before paying twice. Also a centred amount field and calmer dark theme."
 }

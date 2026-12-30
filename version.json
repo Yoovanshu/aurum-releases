@@ -1,7 +1,7 @@
 {
- "versionCode": 8,
- "versionName": "1.7.0",
+ "versionCode": 9,
+ "versionName": "1.8.0",
  "apk": "aurum.apk",
- "sha256": "7e46a82b99f75714a0cf5d1686ab8b01f67a219d2b8c47c03a0830d27e283bbe",
- "notes": "New liquid glass look, graphite and gold. Simpler screens, three home screen widgets, category view."
+ "sha256": "0fc7441fabce1b365ad9c481c5c9c37e29696acf9ced1022f6f5a5b5da8c3dde",
+ "notes": "Black and white glass look with optional accents. Simpler screens, three home screen widgets, category view."
 }

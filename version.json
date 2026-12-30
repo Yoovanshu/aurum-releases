@@ -1,0 +1,7 @@
+{
+ "versionCode": 2,
+ "versionName": "1.1.0",
+ "apk": "aurum.apk",
+ "sha256": "1aeb134952b96ca00910c1891793796143904041c8284d79fc0be8184f1f5b5b",
+ "notes": "First release: spending log, cards, dues, insights, backups."
+}

@@ -1,7 +1,7 @@
 {
- "versionCode": 3,
- "versionName": "1.2.0",
+ "versionCode": 4,
+ "versionName": "1.3.0",
  "apk": "aurum.apk",
- "sha256": "7199edb78ad29c7d5e38307872f618d52a3bdb89df07ec7b9497c732166e0945",
- "notes": "Cash and UPI Lite are now Reserves, left out of the home balance and folded away until you tap."
+ "sha256": "d44bfdc12f99f752929cb7b3fa21467bc978d85d45b7dfcb87584fb9961e6c47",
+ "notes": "Calmer dark theme (charcoal and gold), bigger controls, all entry types visible. Includes Reserves for Cash and UPI Lite."
 }

@@ -1,7 +1,7 @@
 {
- "versionCode": 13,
- "versionName": "1.12.0",
+ "versionCode": 14,
+ "versionName": "1.13.0",
  "apk": "aurum.apk",
- "sha256": "35a7ad8080f0ac46ea8b0c19068a3cec9d8f23a0f7bb35841b43ec404badd3fa",
- "notes": "Search with filters, investments with SIPs and gain or loss, update notifications, coloured cards in light mode."
+ "sha256": "67dad48ac7429d1f9458ebcfe133cff0568ab33e85205deef9ad7a1e7851e530",
+ "notes": "Dues can be marked as estimates (shown with ~), and amounts that cancel to zero close by themselves."
 }

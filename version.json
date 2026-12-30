@@ -1,7 +1,7 @@
 {
- "versionCode": 6,
- "versionName": "1.5.0",
+ "versionCode": 7,
+ "versionName": "1.6.0",
  "apk": "aurum.apk",
- "sha256": "78822a24d4b2793f8ef923440c4e12535e46d7dbcfae4fdbfa3d89f48ceec413",
- "notes": "Cards: extra paid is tracked and shown, with a warning before paying twice. Also a centred amount field and calmer dark theme."
+ "sha256": "289082e767b1cc3d435a6a7bcbd39fa8b82345e0189ceb52ffa8110c817a7e85",
+ "notes": "Simpler screens, three home screen widgets, entries grouped by category."
 }

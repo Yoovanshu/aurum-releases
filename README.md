@@ -20,6 +20,8 @@ bill and get your share back later, a card payment takes days to show, you lend 
 - **Dues both ways**, with full or part settlement, reminders and reopening.
 - **Credit cards**: amount owed, due dates, overpayments and payments the bank has not shown yet.
 - **Itemised logging** with one category per item and any number of tags (healthy, protein, eating out).
+- **Investments**: mutual, index, gold and silver funds, stocks, PPF and more, with SIPs and gain or loss.
+- **Search everything** by text, date range, payment mode, category, tag, person or amount.
 - **Weekly and monthly insights**, budgets, recurring bills, savings goals and fixed deposits.
 - **Home screen widgets**, PIN and fingerprint lock, light and dark themes.
 - **Your data stays on your phone.** No account, no server, no analytics. Export to JSON or CSV.

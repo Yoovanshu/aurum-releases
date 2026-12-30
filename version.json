@@ -1,7 +1,7 @@
 {
- "versionCode": 12,
- "versionName": "1.11.0",
+ "versionCode": 13,
+ "versionName": "1.12.0",
  "apk": "aurum.apk",
- "sha256": "548adebbadf05d1c6586522695903e85caaa3bb219a9ae6c769df6720f192109",
- "notes": "Spending shows real money moved, weekly insights, coloured dark tiles, Auto/Cab/Bike taxi, For home, and many fixes to dues."
+ "sha256": "35a7ad8080f0ac46ea8b0c19068a3cec9d8f23a0f7bb35841b43ec404badd3fa",
+ "notes": "Search with filters, investments with SIPs and gain or loss, update notifications, coloured cards in light mode."
 }

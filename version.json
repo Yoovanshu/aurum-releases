@@ -1,7 +1,7 @@
 {
- "versionCode": 9,
- "versionName": "1.8.0",
+ "versionCode": 10,
+ "versionName": "1.9.0",
  "apk": "aurum.apk",
- "sha256": "0fc7441fabce1b365ad9c481c5c9c37e29696acf9ced1022f6f5a5b5da8c3dde",
- "notes": "Black and white glass look with optional accents. Simpler screens, three home screen widgets, category view."
+ "sha256": "89879104ac5b80451b410bfd479eca0dee444207025f8dd8d4b595e20fdaf41f",
+ "notes": "New logo. Start fresh keeps your old records. Fixes pop-ups appearing inside cards."
 }

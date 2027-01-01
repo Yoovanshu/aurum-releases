@@ -1,7 +1,7 @@
 {
- "versionCode": 15,
- "versionName": "1.14.0",
+ "versionCode": 16,
+ "versionName": "1.15.0",
  "apk": "aurum.apk",
- "sha256": "8e0f0d4f97e1c50b80e11eb2138df75e2042bfb7a2c429b7dedf609a9bf59042",
- "notes": "No more How choice for cards, RuPay is set on the card, and saving a card spend shows what it did to your dues."
+ "sha256": "78d1e9699e94b0fe8c39f6ea8c02de3d54c0da168fc95c12ecf8672544e56832",
+ "notes": "Statements for every card and account, plus a combined one, with plus and minus, mode and what for."
 }

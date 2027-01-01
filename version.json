@@ -1,7 +1,7 @@
 {
- "versionCode": 14,
- "versionName": "1.13.0",
+ "versionCode": 15,
+ "versionName": "1.14.0",
  "apk": "aurum.apk",
- "sha256": "67dad48ac7429d1f9458ebcfe133cff0568ab33e85205deef9ad7a1e7851e530",
- "notes": "Dues can be marked as estimates (shown with ~), and amounts that cancel to zero close by themselves."
+ "sha256": "8e0f0d4f97e1c50b80e11eb2138df75e2042bfb7a2c429b7dedf609a9bf59042",
+ "notes": "No more How choice for cards, RuPay is set on the card, and saving a card spend shows what it did to your dues."
 }
